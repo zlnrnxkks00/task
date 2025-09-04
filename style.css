@@ -1,0 +1,715 @@
+header {
+  background-color: #4B2C5E;
+  color: white;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.header__container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  
+  max-width: 1200px;
+  height: 80px;
+  margin: 0 auto;
+
+  padding: 16px 40px;
+  box-sizing: border-box;
+}
+
+.header__left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo {
+  width: 106px;
+  height: 48px;
+}
+
+.tagline {
+  font-size: 14px;
+  font-weight: bold;
+  color: #ff4d4d;
+}
+
+.header__nav {
+  display: flex;
+  gap: 25px;
+  justify-content: center;
+}
+
+.header__nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 15px;
+  transition: color 0.3s ease;
+}
+
+.header__nav a:hover {
+  color: #ffcc00;
+}
+
+.header__right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.flag-icon {
+  width: 24px;
+  height: 16px;
+}
+
+.lang-code {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  color: #fff;
+}
+
+.hero {
+  background-image: url(images/hero.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 57px 40px;
+
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.hero__content {
+  max-width: 457px;
+
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  background-color: #ffffff;
+  color: #5e5d5d;
+  font-size: 14px;
+  font-weight: 500;
+  padding: 6px 12px;
+  border-radius: 6px;
+  margin-bottom: 16px;
+}
+
+.badge img {
+  width: 20px;
+  height: 14px;
+  margin-right: 8px;
+}
+
+.hero h1 {
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-top: 0;
+  margin-bottom: 16px;
+  color: #f9f9f9;
+}
+
+.hero p {
+  font-size: 20px;
+  line-height: 1.6;
+  margin-bottom: 30px;
+  color: #C5C5C5;
+}
+
+.hero-button {
+  display: inline-block;
+  background-color: #46B3A4;
+  color: #fff;
+  font-weight: 600;
+  padding: 14px 24px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 16px;
+  transition: background-color 0.3s ease;
+}
+
+.hero-button:hover {
+  background-color: #46B3A4;
+}
+
+
+
+
+
+
+
+
+
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background-color: #fff;
+  color: #333;
+}
+
+.aboutUs {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  padding: 60px 40px;
+  max-width: 1200px;
+  margin: auto;
+  box-sizing: border-box;
+}
+
+
+.about__text {
+  width: 548px;
+  height: 327px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px; 
+}
+
+.about__text h2 {
+  font-size: 32px;
+  font-weight: 600;
+  margin: 0;
+  margin-bottom: 0px;
+}
+
+.about__text .subtitle {
+  font-family: 'Inter', sans-serif;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0;
+  color: #464646;
+  margin-top: 0px; 
+  margin-bottom: 1px;
+}
+
+.about__text p {
+  font-size: 16px;
+  line-height: 24px;
+  margin: 0;
+  color: #464646;
+}
+
+.about__text strong {
+  font-weight: 600;
+}
+
+.about__text ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px; 
+}
+
+.about__text li {
+  display: flex;
+  align-items: center;
+  font-size: 16px;
+  line-height: 24px;
+  gap: 8px;
+  color: #464646;
+}
+
+.icon.about-us {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
+
+.about-image {
+  width: 548px;
+  height: 327px;
+  flex-shrink: 0;
+}
+
+.about-image img {
+  width: 100%;
+  height: 100%;
+  border-radius: 12px;
+  object-fit: cover;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background-color: #F4F4F4;
+  color: #1a1a1a;
+}
+
+.products {
+  max-width: 1200px;
+  margin: auto;
+  padding: 60px 20px;
+}
+
+.products h2 {
+  font-size: 32px;
+  font-weight: 600;
+  text-align: left;
+  margin-bottom: 40px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px;
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.section img {
+  width: 100%;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.section h3 {
+  font-size: 20px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.section ul {
+  list-style: disc;
+  padding-left: 20px;
+  margin: 0;
+}
+
+.section li {
+  font-size: 15px;
+  line-height: 1.6;
+  margin-bottom: 8px;
+}
+
+.section li strong {
+  color: #000;
+}
+
+.button-wrapper {
+  text-align: center;
+  margin-top: 60px;
+}
+
+.cta-button {
+  background-color: #45b1a2;
+  color: #fff;
+  font-weight: 600;
+  padding: 14px 28px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+
+
+
+
+
+
+
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;700&display=swap');
+
+
+.why-mandato {
+
+  background-color: #4F378B;
+
+}
+
+.why-mandato__container {
+  width: 1200px;
+  min-height: 303px;
+  margin: 0 auto;
+    color: #fff;
+  padding: 48px 40px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.why-mandato h2 {
+  font-family: 'Inter', sans-serif;
+  font-weight: 700;
+  font-size: 32px;
+  line-height: 100%;
+  margin: 0;
+  text-align: left;
+}
+
+.features {
+  width: 1120px;
+  height: 136px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.feature {
+  flex: 1; 
+  display: flex;
+  flex-direction: column; 
+  align-items: center;
+  text-align: center;
+  gap: 16px;
+}
+
+.icon {
+  width: 48px;
+  height: 48px;
+  background-color: #46B3A4;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon img {
+  width: 25px;
+  height: 25px;
+  filter: brightness(0) invert(1);
+}
+
+.feature p {
+  font-family: 'Inter', sans-serif;
+  font-weight: 200;
+  font-style: normal;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0px;
+  text-align: center;
+  vertical-align: middle;
+  margin: 0;
+  color: #fff;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.industries {
+  width: 1200px;
+  height: 347px;
+  padding: 48px 40px;
+  box-sizing: border-box;
+
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+
+  background-color: #F4F4F4;
+  margin: 0 auto;
+}
+
+.industries-header {
+  flex: 1 1 100%;
+}
+
+.industries-header h2 {
+  font-family: 'Inter', sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 32px;
+  line-height: 100%;
+  letter-spacing: 0px;
+  margin: 0;
+  text-align: left;
+  color: #000;
+}
+
+.industries-content {
+  flex: 1 1 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.industry-grid {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 15px;
+}
+
+.industry-card {
+  width: 173.33px;
+  height: 120px;
+  background-color: #ffffff;
+  border-radius: 8px;
+  padding: 16px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  text-align: center;
+  color: #000000;
+  padding-top: 2%;
+}
+
+.icon.industries {
+  width: 40px;
+  height: 40px;
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.icon.industries svg {
+  max-width: 100%;
+  max-height: 100%;
+  width: 48px;
+  height: 48px;
+  color: #000000;
+  object-fit: contain;
+  display: block;
+  
+}
+
+
+.label {
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 16px;
+  line-height: 24px;
+  text-align: center;
+  color: #000000;
+}
+
+.footer-text {
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 20px;
+  line-height: 28px;
+  letter-spacing: 0px;
+  text-align: center;
+  margin-top: 40px;
+  color: #000000;
+}
+
+
+
+
+
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap');
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background-color: #F4F4F4;
+  color: #1a1a1a;
+}
+
+
+.payment-section {
+  width: 1200px;
+  height: 339.44px;
+  padding: 48px 40px;
+  margin: 0 auto;
+  box-sizing: border-box;
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  opacity: 1;
+}
+
+
+.payment-text h2 {
+  font-size: 32px;
+  font-weight: 700;
+  margin: 0 0 12px 0;
+  text-align: left;
+}
+
+.payment-text p {
+  font-size: 16px;
+  font-weight: 400;
+  margin: 0;
+  max-width: 600px;
+  text-align: left;
+  white-space: nowrap;
+}
+
+
+.payment-logos {
+  width: 1120px;
+  height: 132.44px;
+  display: flex;
+  flex-wrap: wrap;      
+  column-gap: 32px;     
+  row-gap: 16px;
+  align-items: center;
+  justify-content: flex-start;
+  margin: 0 auto;
+}
+
+.payment-logos img {
+  width: 100px;    
+  height: auto;          
+  object-fit: contain;
+}
+
+
+
+
+
+
+
+
+
+
+.footer {
+  width: 1200px;
+  padding: 40px;
+  margin: auto;
+  background-color: #4F378B;
+  font-family: 'Inter', sans-serif;
+  box-sizing: border-box;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+}
+
+.footer-logo.footer img {
+  width: 128px;
+  height: 51px;
+  object-fit: contain;
+}
+
+.footer-center {
+  width: 768px;
+  height: 92px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+}
+
+
+.footer-bottom-nav {
+  width: 768px;
+  height: 28px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.footer-bottom-nav a {
+  font-family: 'Inter', sans-serif;
+  font-weight: 700;
+  font-size: 14px;
+  text-align: center;
+  color: #fff;
+  text-decoration: none;
+  position: relative;
+}
+
+.footer-bottom-nav a:hover {
+  text-decoration: underline;
+}
+
+.footer-bottom-nav a:not(:last-child)::after {
+  content: '';
+  display: inline-block;
+  width: 4px;
+  height: 4px;
+  background-color: #C5C5C5;
+  border-radius: 50%;
+  margin-left: 16px;
+  vertical-align: middle;
+}
+
+
+
+.footer-center p {
+  font-weight: 500;
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.8);
+  margin: 0;
+}
+
+.footer-center .pci-logo {
+  width: 72px;
+  height: 28px;
+  object-fit: contain;
+}
+
+
+.footer-socials {
+  width: 160px;
+  height: 48px;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.footer-socials a {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.footer-socials img {
+  width: 48px;
+  height: 48px;
+  filter: brightness(0) invert(1);
+}
